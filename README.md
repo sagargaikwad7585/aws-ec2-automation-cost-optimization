@@ -1,4 +1,4 @@
-# AWS EC2 Automation – Shift-Based Cost Optimization
+# AWS EC2 Automation and Cost Optimization
 
 This repository is based on the project files and implementation notes supplied with the project.
 
